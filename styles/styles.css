@@ -1,0 +1,106 @@
+body{
+    font-family: 'Montserrat', sans-serif;
+}
+.main{
+    display: flex;
+    flex-direction: row-reverse;
+    background-color: #E5E5E5;
+    margin: 0px auto;
+    padding: 1%;
+    width: 1200px;
+    box-shadow: 6px 6px 20px rgba(0, 0, 0, 0.1);
+}
+/* Sidebar */
+.sidebar{
+    background-color: #1E2939;
+    color: #fff;
+}
+.img{
+    margin: 40px 0px;
+}
+.contacts{
+    margin-left: 40px;
+}
+.tech_skills{
+    margin-left: 40px;
+}
+.soft_Skills{
+    margin-left: 40px;
+}
+
+/* Main content */
+.main_content{
+    background-color: #fff;
+    padding-top: 100px;
+    padding-left: 90px;
+    width: calc(100% - 370px); 
+}
+.about_user{
+    width: 400px;
+}
+.projects{
+    margin-top: 40px;
+}
+.work{
+    margin-top: 40px;
+    width: 630px;
+}
+.education{
+    margin-top: 40px;
+    margin-bottom: 45px;
+}
+/* text */
+.orange{
+    color: #FB6D3A;
+}
+.rad{
+    display: flex;
+}
+.projekts-item{
+    font-style: normal;
+    font-weight: 700;
+    font-size: 22px;
+    line-height: 27px;
+    color: #000000;
+}
+.projekt{
+    font-style: normal;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 27px;
+    color: #595959;
+}
+.projekt_2{
+    font-style: normal;
+    font-weight: 700;
+    font-size: 22px;
+    line-height: 27px;
+    color: #FFFFFF;
+}
+.projekts-item_2{
+    font-style: normal;
+    font-weight: 700;
+    font-size: 22px;
+    line-height: 27px;
+    color: #FB6D3A;
+}
+.sulk{
+    font-style: normal;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 24px;
+    color: #FFFFFF;
+}
+.name{
+    font-size: 45px;
+}
+.za2{
+    font-size: 25px;
+}
+.projekt_3{
+    font-style: normal;
+    font-weight: 700;
+    font-size: 15px;
+    line-height: 27px;
+    color: #595959;
+}
